@@ -1,0 +1,6 @@
+{
+  "name": "كتيّب المسار — التتبع والتخطيط الشهري والأسبوعي",
+  "description": "أداة عملية لتتبع العادات والصلوات والنوم وتخطيط الشهر بنظام الأسبوع وتوليد كتيّب PDF جاهز للطباعة (A4 أفقي)، تعمل دون إنترنت مع إشعارات التذكير.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
